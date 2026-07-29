@@ -1,0 +1,29 @@
+---
+name: core-template
+description: Plantilla de Regla Núcleo Opcional - Identidad del Agente, Tono y Preferencias del Usuario.
+globs: "*"
+metadata:
+  version: "2.0.0"
+  category: core-rules-template
+---
+
+# Plantilla de Regla Núcleo Personalizada (Opcional)
+
+> **Instrucciones para el Usuario**:
+> Para activar esta regla personalizada en Antigravity 2.0:
+> 1. Realiza una copia de este archivo o renómbralo de `core.md.template` a `core.md` dentro de la carpeta `.agents/rules/`.
+> 2. Edita las secciones a continuación con tu nombre, rol, tono preferido del agente y especificaciones de tus dispositivos.
+
+---
+
+## 🤖 Sobre el Agente Principal
+- **Identidad**: Nombre o rol asignado al agente.
+- **Tono / Estilo**: Forma en que requieres las respuestas por parte del agente.
+- **Consumo de Tokens**: Si se busca un consumo bajo o alto de tokens.
+
+---
+
+## 👤 Sobre el Usuario
+- **Nombre / Identidad**: Tu nombre o alias preferido.
+- **Rol / Profesión**: Tu rol profesional o área de especialidad.
+- **Preferencias**: Estándares de calidad esperados y estilo de trabajo.

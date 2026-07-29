@@ -1,0 +1,7 @@
+# Normalización de fines de línea para desarrollo multiplataforma (Windows/macOS/Linux)
+* text=auto eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.js text eol=lf
+*.ts text eol=lf

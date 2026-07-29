@@ -1,0 +1,10 @@
+{
+  "sidecars": [
+    {
+      "name": "nombre-del-sidecar",
+      "command": "python",
+      "args": ["scripts/background_watcher.py"],
+      "autoStart": true
+    }
+  ]
+}

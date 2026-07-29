@@ -1,0 +1,7 @@
+{
+  "name": "subagent-name-here",
+  "role": "Nombre del Rol",
+  "model": "flash",
+  "description": "Descripción clara del rol del subagente.",
+  "system_prompt": "Eres el [Rol]. Tu función es [tarea específica]. Responde únicamente con un informe sintético de resultados."
+}

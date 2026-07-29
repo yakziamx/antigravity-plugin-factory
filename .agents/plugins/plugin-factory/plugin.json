@@ -1,0 +1,7 @@
+{
+  "name": "plugin-factory",
+  "description": "Fábrica autónoma universal de Plugins para diseñar, crear, actualizar y eliminar plugins modulares de Antigravity 2.0 con máxima eficiencia y estándar de excelencia.",
+  "version": "2.0.0",
+  "author": "Yakzia (https://github.com/yakziamx)",
+  "category": "architecture"
+}

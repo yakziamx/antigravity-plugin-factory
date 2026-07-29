@@ -1,0 +1,14 @@
+{
+  "hooks": [
+    {
+      "event": "on_file_save",
+      "action": "run_command",
+      "command": "npm run format"
+    },
+    {
+      "event": "on_tool_execute",
+      "action": "log",
+      "message": "Herramienta ejecutada con éxito."
+    }
+  ]
+}
