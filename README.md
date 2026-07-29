@@ -1,7 +1,7 @@
 # Antigravity 2.0 - Plugin Factory
 
 > **Motor Autónomo y Fábrica de Plugins Modulares para Google Antigravity 2.0**  
-> Creado y Diseñado por **Yakzia** ([github.com/yakziamx](https://github.com/yakziamx))
+> Creado y Diseñado por **Jonathan Mendoza (Yakzia)** ([github.com/yakziamx](https://github.com/yakziamx))
 
 ---
 
@@ -24,7 +24,7 @@ Sin embargo, estructurar un plugin profesional manualmente requiere lidiar con u
 
 ---
 
-## 🌟 ¿Por me sirve `Antigravity 2.0 - Plugin Factory`?
+## 🌟 ¿Por qué me sirve `Antigravity 2.0 - Plugin Factory`?
 
 **`antigravity-plugin-factory`** convierte tu entorno en una **fábrica inteligente de plugins**. No necesitas ser un programador experto ni escribir código complejo: solo le pides en español lo que necesitas y el motor construye todo el plugin por ti.
 
@@ -127,7 +127,7 @@ El Agente Principal consultará la documentación oficial, generará el Artefact
 Este repositorio es 100% universal e independiente por defecto. Si deseas configurar tu propia identidad, tono preferido del agente o especificaciones de tus dispositivos:
 
 1. Ve a la carpeta `.agents/rules/`.
-2. Copia o renombra el archivo de plantilla [.agents/rules/core.md.template](file:///d:/GitHub/yakziamx/antigravity/.agents/rules/core.md.template) a `.agents/rules/core.md`.
+2. Copia o renombra el archivo de plantilla [.agents/rules/core.md.template](file:///d:/GitHub/yakziamx/antigravity-plugin-factory/.agents/rules/core.md.template) a `.agents/rules/core.md`.
 3. Personaliza tu nombre, rol y preferencias. Antigravity 2.0 cargará automáticamente tu regla núcleo.
 
 ---
@@ -150,7 +150,7 @@ Plugin Factory prioriza la consulta en vivo de la documentación oficial de Goog
 
 ## 👤 Autor
 
-Diseñado y creado por **Yakzia**:
+Diseñado y creado por **Jonathan Mendoza (Yakzia)**:
 - **GitHub**: [github.com/yakziamx](https://github.com/yakziamx)
 - **Repositorio Oficial**: [github.com/yakziamx/antigravity-plugin-factory](https://github.com/yakziamx/antigravity-plugin-factory)
 
@@ -158,7 +158,7 @@ Diseñado y creado por **Yakzia**:
 
 ## 📄 Licencia
 
-Este proyecto es código abierto distribuido bajo la [Licencia MIT](LICENSE). Puedes usarlo, modificarlo, compartirlo y comercializarlo libremente, con la condición de mantener el aviso de derechos de autor y reconocimiento a **Yakzia** ([github.com/yakziamx](https://github.com/yakziamx)) como autor original.
+Este proyecto es código abierto distribuido bajo la [Licencia MIT](LICENSE). Puedes usarlo, modificarlo, compartirlo y comercializarlo libremente, con la condición de mantener el aviso de derechos de autor y reconocimiento a **Jonathan Mendoza (Yakzia)** ([github.com/yakziamx](https://github.com/yakziamx)) como autor original.
 
 ---
 
